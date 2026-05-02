@@ -1,0 +1,15 @@
+project_name           = "aircon-iot"
+environment            = "dev"
+location               = "southeastasia"
+device_id              = "ESP32_AC_01"
+iot_hub_sku            = "S1"
+iot_hub_capacity       = 1
+consumer_group_name    = "aircon-dashboard"
+app_service_sku_name   = "B1"
+node_version           = "22-lts"
+app_service_always_on  = true
+
+tags = {
+  app         = "azure-iot-aircon-control"
+  environment = "dev"
+}
